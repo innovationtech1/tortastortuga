@@ -1,78 +1,15 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tortas Tortuga - San Antonio</title>
-    <meta name="description" content="Las mejores tortas de San Antonio, Texas. ¡Pide ahora!">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tortas Tortuga</title>
+<script>/* Versión anterior: todo pasa a la app actual. */ location.replace('/tortastortugav9/index.html' + location.search + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0;url=/tortastortugav9/index.html"></noscript>
 </head>
-<body>
-    <header class="header">
-        <div class="logo">🐢 Tortas Tortuga</div>
-        <div class="cart-icon" id="cart-icon">
-            🛒 <span id="cart-count">0</span>
-        </div>
-    </header>
-
-    <main>
-        <section class="hero">
-            <h1>Las Verdaderas Tortas de Texas</h1>
-            <p>Todos nuestros combos incluyen Chips y Refresco de Lata.</p>
-        </section>
-
-        <section class="menu" id="menu-container">
-            <!-- Productos renderizados por JS -->
-        </section>
-    </main>
-
-    <!-- Modal Carrito -->
-    <div class="modal-overlay" id="cart-modal">
-        <div class="cart-container">
-            <div class="cart-header">
-                <h2>Tu Pedido</h2>
-                <button id="close-cart" class="close-btn">×</button>
-            </div>
-            <div class="cart-items" id="cart-items">
-                <!-- Items del carrito -->
-                <p class="empty-cart">Tu carrito está vacío 🥺</p>
-            </div>
-            <div class="cart-footer">
-                <div class="total-row">
-                    <span>Total:</span>
-                    <span id="cart-total">$0.00</span>
-                </div>
-                <div class="checkout-form">
-                    <input type="text" id="customer-name" placeholder="Tu Nombre" required>
-                    <input type="tel" id="customer-phone" placeholder="Tu Teléfono (opcional)" style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 1rem; font-family: inherit;">
-                    
-                    <div class="delivery-options">
-                        <label>
-                            <input type="radio" name="order-type" value="pickup" checked>
-                            Recoger en Tienda
-                        </label>
-                        <label>
-                            <input type="radio" name="order-type" value="delivery">
-                            Entrega a Domicilio
-                        </label>
-                    </div>
-
-                    <div id="location-section" style="display: none; margin-bottom: 1rem;">
-                        <button type="button" id="get-location-btn" class="location-btn">📍 Obtener mi ubicación actual</button>
-                        <p id="location-status" class="location-status"></p>
-                    </div>
-
-                    <div class="wait-time-estimate" id="wait-time-display">
-                        ⏱️ Tiempo estimado: <strong>20 minutos</strong>
-                    </div>
-
-                    <button id="checkout-btn" class="whatsapp-btn">Pedir por WhatsApp 💬</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <script src="app.js"></script>
+<body style="font-family:sans-serif;text-align:center;padding:3rem 1rem;background:#111;color:#fff">
+<p>Tortas Tortuga tiene una app nueva.</p>
+<p><a href="/tortastortugav9/index.html" style="color:#FF7A33">Abrir la app</a></p>
 </body>
 </html>
